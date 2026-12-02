@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+session.json
+device_id
+hma-auth.txt
+*.ovpn

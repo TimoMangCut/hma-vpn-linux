@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=HMA VPN
+Comment=HMA VPN Server Switcher (OpenVPN)
+Exec=/usr/bin/python3 __INSTALL_DIR__/hma_gui.py
+Icon=__INSTALL_DIR__/hma-logo.png
+Terminal=false
+Type=Application
+Categories=Network;
+StartupWMClass=com.local.hmavpn.gui
+StartupNotify=true
